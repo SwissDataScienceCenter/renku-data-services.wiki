@@ -2,7 +2,7 @@ Coding guidelines for renku data services.
 
 ## `@property`
 
-Rule: Do not use if there are side effects in the function.
+Rule: Do not use `@property` if there are side effects in the function.
 
 Good: 
 ```python
